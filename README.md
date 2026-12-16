@@ -61,6 +61,4 @@ python3 test_ledges.py
 
 Cada teste usa seus próprios saves e preferências e apaga tudo no fim; logs e capturas ficam em `tools/bots/out/`.
 
-## Segredos
-
 - **↑ ↑ ↓ ↓ ←  →  ←  →  B A** 
