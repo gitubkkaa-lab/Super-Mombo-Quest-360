@@ -1,0 +1,1 @@
+GhostShip={"region":0, "roomPosition":{"x":8, "y":8}, "roomSize":{"x":8, "y":4}, "exitLeftTop":{"roomName":"none"},"exitLeftBottom":{"roomName":"none"},"exitRightTop":{"roomName":"none"},"exitRightBottom":{"roomName":"none"}}
