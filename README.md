@@ -63,5 +63,4 @@ Cada teste usa seus próprios saves e preferências e apaga tudo no fim; logs e 
 
 ## Segredos
 
-- No menu inicial, **Cima Cima Baixo Baixo Esquerda Direita Esquerda Direita B A** desbloqueia a skin do Mombo de
-  Coroa para o perfil conectado. A troca de skin é no totem da vila.
+- **↑ ↑ ↓ ↓ ←  →  ←  →  B A** 
